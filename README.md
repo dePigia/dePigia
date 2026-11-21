@@ -9,11 +9,4 @@ I often find myself creating small games for small game jams with the aim of hav
 
 My favorite tools are godot, libresprite, jsfxr and bosca ceoil blue
 
-Now i'm also creating a game engine, the [Flint Engine](https://github.com/dePigia/Flint), just for fun.
-
-Fun Facts:
-* I’m a huge music lover, expecialy extreme metal music
-* My coding is powered by coke and coffee 
-* **Hobbies:** manga, videogames, guitar and rpgs
-
 Email: amsalvadori49@gmail.com

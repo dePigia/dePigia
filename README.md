@@ -9,6 +9,6 @@ I often find myself creating small games for small game jams with the aim of hav
 
 My favorite tools are godot, libresprite, jsfxr and bosca ceoil blue
 
-I am currently studying computer science at the University of Pisa
+I am currently studying computer science at the [University of Pisa](https://www.unipi.it/en/) in Italy
 
 Email: amsalvadori49@gmail.com
